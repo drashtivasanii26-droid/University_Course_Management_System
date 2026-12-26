@@ -210,7 +210,7 @@ The project also demonstrates advanced SQL concepts for retrieving, filtering, a
 ```text
 University_Course_Management/
 │
-├── University_Course_Managemen.sql
+├── University_Course_Management_System.sql
 ├── Output.txt
 └── README.md
 ```
@@ -218,5 +218,5 @@ University_Course_Management/
 ---
 
 ```text
-                                      ✨ Thank You ✨
+                                         ✨ Thank You ✨
 ```
