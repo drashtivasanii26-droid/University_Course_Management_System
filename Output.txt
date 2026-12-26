@@ -1,0 +1,549 @@
+Enter password: ***********
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 51
+Server version: 8.0.46 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2026, Oracle and/or its affiliates.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> source C:\AI-ML & DATA SCIENCE\DAKSHESH SIR\University Course Management System\University_Course_Management_System.sql
+Query OK, 1 row affected, 1 warning (0.00 sec)
+
+Database changed
+Query OK, 0 rows affected (0.02 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+
+Query OK, 0 rows affected (0.02 sec)
+
+Query OK, 5 rows affected (0.00 sec)
+Records: 5  Duplicates: 0  Warnings: 0
+
++--------------+----------------+
+| DepartmentID | DepartmentName |
++--------------+----------------+
+|            1 | PYTHON         |
+|            2 | Mathematics    |
+|            3 | POWER BI       |
+|            4 | AI_ML          |
+|            5 | DATA SCIENCE   |
++--------------+----------------+
+5 rows in set (0.00 sec)
+
+Query OK, 0 rows affected (0.02 sec)
+
+Query OK, 6 rows affected (0.00 sec)
+Records: 6  Duplicates: 0  Warnings: 0
+
++-----------+-----------+----------+-------------------------+------------+----------------+
+| StudentID | FirstName | LastName | Email                   | BirthDate  | EnrollmentDate |
++-----------+-----------+----------+-------------------------+------------+----------------+
+|         1 | Jahi      | Doe      | john.doe@email.com      | 2000-01-15 | 2022-08-01     |
+|         2 | Jani      | Smith    | jane.smith@email.com    | 1999-05-25 | 2021-08-01     |
+|         3 | Alivish   | Johnson  | alice.johnson@email.com | 2001-12-10 | 2022-08-01     |
+|         4 | Bijara    | Brown    | bob.brown@email.com     | 2000-08-20 | 2022-08-01     |
+|         5 | Charlie   | Davis    | charlie.davis@email.com | 2001-03-12 | 2022-08-01     |
+|         6 | Drashti   | Vasani   | drashti@email.com       | 2002-05-15 | 2023-08-01     |
++-----------+-----------+----------+-------------------------+------------+----------------+
+6 rows in set (0.00 sec)
+
+Query OK, 0 rows affected (0.03 sec)
+
+Query OK, 6 rows affected (0.01 sec)
+Records: 6  Duplicates: 0  Warnings: 0
+
++----------+---------------------+--------------+---------+
+| CourseID | CourseName          | DepartmentID | Credits |
++----------+---------------------+--------------+---------+
+|      101 | Introduction to SQL |            1 |       3 |
+|      102 | Data Structures     |            2 |       4 |
+|      103 | Algorithms          |            2 |       3 |
+|      104 | Machine Learning    |            4 |       4 |
+|      105 | Data Analysis       |            5 |       4 |
+|      106 | Python Programming  |            1 |       3 |
++----------+---------------------+--------------+---------+
+6 rows in set (0.00 sec)
+
+Query OK, 0 rows affected (0.03 sec)
+
+Query OK, 6 rows affected (0.00 sec)
+Records: 6  Duplicates: 0  Warnings: 0
+
++--------------+-----------+----------+-------------------------+--------------+
+| InstructorID | FirstName | LastName | Email                   | DepartmentID |
++--------------+-----------+----------+-------------------------+--------------+
+|            1 | Alice     | Johnson  | alice.johnson@univ.com  |            1 |
+|            2 | Bob       | Lee      | bob.lee@univ.com        |            2 |
+|            3 | Charlie   | Wilson   | charlie.wilson@univ.com |            3 |
+|            4 | Diana     | Miller   | diana.miller@univ.com   |            4 |
+|            5 | Eve       | Davis    | eve.davis@univ.com      |            5 |
+|            6 | David     | Smith    | david.smith@univ.com    |            1 |
++--------------+-----------+----------+-------------------------+--------------+
+6 rows in set (0.00 sec)
+
+Query OK, 0 rows affected (0.03 sec)
+
+Query OK, 12 rows affected (0.00 sec)
+Records: 12  Duplicates: 0  Warnings: 0
+
++--------------+-----------+----------+----------------+
+| EnrollmentID | StudentID | CourseID | EnrollmentDate |
++--------------+-----------+----------+----------------+
+|            1 |         1 |      101 | 2022-08-01     |
+|            2 |         1 |      102 | 2022-08-01     |
+|            3 |         2 |      101 | 2021-08-01     |
+|            4 |         2 |      102 | 2021-08-01     |
+|            5 |         3 |      101 | 2022-08-01     |
+|            6 |         3 |      102 | 2022-08-01     |
+|            7 |         4 |      101 | 2022-08-01     |
+|            8 |         4 |      102 | 2022-08-01     |
+|            9 |         5 |      101 | 2022-08-01     |
+|           10 |         5 |      102 | 2022-08-01     |
+|           11 |         6 |      101 | 2023-08-01     |
+|           12 |         6 |      102 | 2023-08-01     |
++--------------+-----------+----------+----------------+
+12 rows in set (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+
++--------------+----------------+
+| DepartmentID | DepartmentName |
++--------------+----------------+
+|            1 | PYTHON         |
+|            2 | Mathematics    |
+|            3 | POWER BI       |
+|            4 | AI_ML          |
+|            5 | DATA SCIENCE   |
+|            6 | DATA ANALYTICS |
++--------------+----------------+
+6 rows in set (0.00 sec)
+
++-----------+-----------+----------+-------------------------+------------+----------------+
+| StudentID | FirstName | LastName | Email                   | BirthDate  | EnrollmentDate |
++-----------+-----------+----------+-------------------------+------------+----------------+
+|         1 | Jahi      | Doe      | john.doe@email.com      | 2000-01-15 | 2022-08-01     |
+|         2 | Jani      | Smith    | jane.smith@email.com    | 1999-05-25 | 2021-08-01     |
+|         3 | Alivish   | Johnson  | alice.johnson@email.com | 2001-12-10 | 2022-08-01     |
+|         4 | Bijara    | Brown    | bob.brown@email.com     | 2000-08-20 | 2022-08-01     |
+|         5 | Charlie   | Davis    | charlie.davis@email.com | 2001-03-12 | 2022-08-01     |
+|         6 | Drashti   | Vasani   | drashti@email.com       | 2002-05-15 | 2023-08-01     |
+|         7 | Rahul     | Shah     | rahul@gmail.com         | 2003-05-15 | 2024-08-01     |
++-----------+-----------+----------+-------------------------+------------+----------------+
+7 rows in set (0.00 sec)
+
++----------+---------------------+--------------+---------+
+| CourseID | CourseName          | DepartmentID | Credits |
++----------+---------------------+--------------+---------+
+|      101 | Introduction to SQL |            1 |       3 |
+|      102 | Data Structures     |            2 |       4 |
+|      103 | Algorithms          |            2 |       3 |
+|      104 | Machine Learning    |            4 |       4 |
+|      105 | Data Analysis       |            5 |       4 |
+|      106 | Python Programming  |            1 |       3 |
+|      107 | SQL Advanced        |            1 |       4 |
++----------+---------------------+--------------+---------+
+7 rows in set (0.00 sec)
+
++--------------+-----------+----------+-------------------------+--------------+
+| InstructorID | FirstName | LastName | Email                   | DepartmentID |
++--------------+-----------+----------+-------------------------+--------------+
+|            1 | Alice     | Johnson  | alice.johnson@univ.com  |            1 |
+|            2 | Bob       | Lee      | bob.lee@univ.com        |            2 |
+|            3 | Charlie   | Wilson   | charlie.wilson@univ.com |            3 |
+|            4 | Diana     | Miller   | diana.miller@univ.com   |            4 |
+|            5 | Eve       | Davis    | eve.davis@univ.com      |            5 |
+|            6 | David     | Smith    | david.smith@univ.com    |            1 |
+|            7 | Rahul     | Patel    | rahul@univ.com          |            1 |
++--------------+-----------+----------+-------------------------+--------------+
+7 rows in set (0.00 sec)
+
++--------------+-----------+----------+----------------+
+| EnrollmentID | StudentID | CourseID | EnrollmentDate |
++--------------+-----------+----------+----------------+
+|            1 |         1 |      101 | 2022-08-01     |
+|            2 |         1 |      102 | 2022-08-01     |
+|            3 |         2 |      101 | 2021-08-01     |
+|            4 |         2 |      102 | 2021-08-01     |
+|            5 |         3 |      101 | 2022-08-01     |
+|            6 |         3 |      102 | 2022-08-01     |
+|            7 |         4 |      101 | 2022-08-01     |
+|            8 |         4 |      102 | 2022-08-01     |
+|            9 |         5 |      101 | 2022-08-01     |
+|           10 |         5 |      102 | 2022-08-01     |
+|           11 |         6 |      101 | 2023-08-01     |
+|           12 |         6 |      102 | 2023-08-01     |
+|           13 |         7 |      107 | 2024-08-01     |
++--------------+-----------+----------+----------------+
+13 rows in set (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
++--------------+----------------+
+| DepartmentID | DepartmentName |
++--------------+----------------+
+|            1 | PYTHON         |
+|            2 | Mathematics    |
+|            3 | POWER BI       |
+|            4 | AI_ML          |
+|            5 | DATA SCIENCE   |
+|            6 | DATA SCIENCE   |
++--------------+----------------+
+6 rows in set (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
++-----------+-------------+----------+-------------------------+------------+----------------+
+| StudentID | FirstName   | LastName | Email                   | BirthDate  | EnrollmentDate |
++-----------+-------------+----------+-------------------------+------------+----------------+
+|         1 | Jahi        | Doe      | john.doe@email.com      | 2000-01-15 | 2022-08-01     |
+|         2 | Jani        | Smith    | jane.smith@email.com    | 1999-05-25 | 2021-08-01     |
+|         3 | Alivish     | Johnson  | alice.johnson@email.com | 2001-12-10 | 2022-08-01     |
+|         4 | Bijara      | Brown    | bob.brown@email.com     | 2000-08-20 | 2022-08-01     |
+|         5 | Charlie     | Davis    | charlie.davis@email.com | 2001-03-12 | 2022-08-01     |
+|         6 | Drashti     | Vasani   | drashti@email.com       | 2002-05-15 | 2023-08-01     |
+|         7 | Rahul Kumar | Shah     | rahul@gmail.com         | 2003-05-15 | 2024-08-01     |
++-----------+-------------+----------+-------------------------+------------+----------------+
+7 rows in set (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
++----------+---------------------+--------------+---------+
+| CourseID | CourseName          | DepartmentID | Credits |
++----------+---------------------+--------------+---------+
+|      101 | Introduction to SQL |            1 |       3 |
+|      102 | Data Structures     |            2 |       4 |
+|      103 | Algorithms          |            2 |       3 |
+|      104 | Machine Learning    |            4 |       4 |
+|      105 | Data Analysis       |            5 |       4 |
+|      106 | Python Programming  |            1 |       3 |
+|      107 | Advanced SQL        |            1 |       4 |
++----------+---------------------+--------------+---------+
+7 rows in set (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
++--------------+-------------+----------+-------------------------+--------------+
+| InstructorID | FirstName   | LastName | Email                   | DepartmentID |
++--------------+-------------+----------+-------------------------+--------------+
+|            1 | Alice       | Johnson  | alice.johnson@univ.com  |            1 |
+|            2 | Bob         | Lee      | bob.lee@univ.com        |            2 |
+|            3 | Charlie     | Wilson   | charlie.wilson@univ.com |            3 |
+|            4 | Diana       | Miller   | diana.miller@univ.com   |            4 |
+|            5 | Eve         | Davis    | eve.davis@univ.com      |            5 |
+|            6 | David       | Smith    | david.smith@univ.com    |            1 |
+|            7 | Rahil Kachi | Patel    | rahul@univ.com          |            1 |
++--------------+-------------+----------+-------------------------+--------------+
+7 rows in set (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
++--------------+-----------+----------+----------------+
+| EnrollmentID | StudentID | CourseID | EnrollmentDate |
++--------------+-----------+----------+----------------+
+|            1 |         1 |      101 | 2022-08-01     |
+|            2 |         1 |      102 | 2022-08-01     |
+|            3 |         2 |      101 | 2021-08-01     |
+|            4 |         2 |      102 | 2021-08-01     |
+|            5 |         3 |      101 | 2022-08-01     |
+|            6 |         3 |      102 | 2022-08-01     |
+|            7 |         4 |      101 | 2022-08-01     |
+|            8 |         4 |      102 | 2022-08-01     |
+|            9 |         5 |      101 | 2022-08-01     |
+|           10 |         5 |      102 | 2022-08-01     |
+|           11 |         6 |      101 | 2023-08-01     |
+|           12 |         6 |      102 | 2023-08-01     |
+|           13 |         7 |      104 | 2024-08-01     |
++--------------+-----------+----------+----------------+
+13 rows in set (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+
++--------------+-----------+----------+----------------+
+| EnrollmentID | StudentID | CourseID | EnrollmentDate |
++--------------+-----------+----------+----------------+
+|            1 |         1 |      101 | 2022-08-01     |
+|            2 |         1 |      102 | 2022-08-01     |
+|            3 |         2 |      101 | 2021-08-01     |
+|            4 |         2 |      102 | 2021-08-01     |
+|            5 |         3 |      101 | 2022-08-01     |
+|            6 |         3 |      102 | 2022-08-01     |
+|            7 |         4 |      101 | 2022-08-01     |
+|            8 |         4 |      102 | 2022-08-01     |
+|            9 |         5 |      101 | 2022-08-01     |
+|           10 |         5 |      102 | 2022-08-01     |
+|           11 |         6 |      101 | 2023-08-01     |
+|           12 |         6 |      102 | 2023-08-01     |
++--------------+-----------+----------+----------------+
+12 rows in set (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+
++----------+---------------------+--------------+---------+
+| CourseID | CourseName          | DepartmentID | Credits |
++----------+---------------------+--------------+---------+
+|      101 | Introduction to SQL |            1 |       3 |
+|      102 | Data Structures     |            2 |       4 |
+|      103 | Algorithms          |            2 |       3 |
+|      104 | Machine Learning    |            4 |       4 |
+|      105 | Data Analysis       |            5 |       4 |
+|      106 | Python Programming  |            1 |       3 |
++----------+---------------------+--------------+---------+
+6 rows in set (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+
++--------------+-----------+----------+-------------------------+--------------+
+| InstructorID | FirstName | LastName | Email                   | DepartmentID |
++--------------+-----------+----------+-------------------------+--------------+
+|            1 | Alice     | Johnson  | alice.johnson@univ.com  |            1 |
+|            2 | Bob       | Lee      | bob.lee@univ.com        |            2 |
+|            3 | Charlie   | Wilson   | charlie.wilson@univ.com |            3 |
+|            4 | Diana     | Miller   | diana.miller@univ.com   |            4 |
+|            5 | Eve       | Davis    | eve.davis@univ.com      |            5 |
+|            6 | David     | Smith    | david.smith@univ.com    |            1 |
++--------------+-----------+----------+-------------------------+--------------+
+6 rows in set (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+
++-----------+-----------+----------+-------------------------+------------+----------------+
+| StudentID | FirstName | LastName | Email                   | BirthDate  | EnrollmentDate |
++-----------+-----------+----------+-------------------------+------------+----------------+
+|         1 | Jahi      | Doe      | john.doe@email.com      | 2000-01-15 | 2022-08-01     |
+|         2 | Jani      | Smith    | jane.smith@email.com    | 1999-05-25 | 2021-08-01     |
+|         3 | Alivish   | Johnson  | alice.johnson@email.com | 2001-12-10 | 2022-08-01     |
+|         4 | Bijara    | Brown    | bob.brown@email.com     | 2000-08-20 | 2022-08-01     |
+|         5 | Charlie   | Davis    | charlie.davis@email.com | 2001-03-12 | 2022-08-01     |
+|         6 | Drashti   | Vasani   | drashti@email.com       | 2002-05-15 | 2023-08-01     |
++-----------+-----------+----------+-------------------------+------------+----------------+
+6 rows in set (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+
++--------------+----------------+
+| DepartmentID | DepartmentName |
++--------------+----------------+
+|            1 | PYTHON         |
+|            2 | Mathematics    |
+|            3 | POWER BI       |
+|            4 | AI_ML          |
+|            5 | DATA SCIENCE   |
++--------------+----------------+
+5 rows in set (0.00 sec)
+
++-----------+-----------+----------+-------------------+------------+----------------+
+| StudentID | FirstName | LastName | Email             | BirthDate  | EnrollmentDate |
++-----------+-----------+----------+-------------------+------------+----------------+
+|         6 | Drashti   | Vasani   | drashti@email.com | 2002-05-15 | 2023-08-01     |
++-----------+-----------+----------+-------------------+------------+----------------+
+1 row in set (0.00 sec)
+
++----------+-----------------+
+| CourseID | CourseName      |
++----------+-----------------+
+|      102 | Data Structures |
+|      103 | Algorithms      |
++----------+-----------------+
+2 rows in set (0.00 sec)
+
++---------------------+----------------+
+| CourseName          | Total_Students |
++---------------------+----------------+
+| Introduction to SQL |              6 |
+| Data Structures     |              6 |
++---------------------+----------------+
+2 rows in set (0.00 sec)
+
++-----------+-----------+----------+
+| StudentID | FirstName | LastName |
++-----------+-----------+----------+
+|         1 | Jahi      | Doe      |
+|         2 | Jani      | Smith    |
+|         3 | Alivish   | Johnson  |
+|         4 | Bijara    | Brown    |
+|         5 | Charlie   | Davis    |
+|         6 | Drashti   | Vasani   |
++-----------+-----------+----------+
+6 rows in set (0.00 sec)
+
++-----------------+
+| Average_Credits |
++-----------------+
+|          3.5000 |
++-----------------+
+1 row in set (0.00 sec)
+
+Query OK, 0 rows affected (0.01 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
+Query OK, 1 row affected (0.00 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
+Query OK, 1 row affected (0.00 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
+Query OK, 1 row affected (0.00 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
+Query OK, 1 row affected (0.00 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
+Query OK, 1 row affected (0.00 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
+Query OK, 1 row affected (0.00 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
+Query OK, 1 row affected (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
++--------------+-----------+----------+-------------------------+--------------+----------+
+| InstructorID | FirstName | LastName | Email                   | DepartmentID | Salary   |
++--------------+-----------+----------+-------------------------+--------------+----------+
+|            1 | Alice     | Johnson  | alice.johnson@univ.com  |            1 | 50000.00 |
+|            2 | Bob       | Lee      | bob.lee@univ.com        |            2 | 60000.00 |
+|            3 | Charlie   | Wilson   | charlie.wilson@univ.com |            3 | 45000.00 |
+|            4 | Diana     | Miller   | diana.miller@univ.com   |            4 | 70000.00 |
+|            5 | Eve       | Davis    | eve.davis@univ.com      |            5 | 55000.00 |
+|            6 | David     | Smith    | david.smith@univ.com    |            7 | 65000.00 |
++--------------+-----------+----------+-------------------------+--------------+----------+
+6 rows in set (0.00 sec)
+
++----------------+
+| Maximum_Salary |
++----------------+
+|       65000.00 |
++----------------+
+1 row in set (0.00 sec)
+
++----------------+----------------+
+| DepartmentName | Total_Students |
++----------------+----------------+
+| PYTHON         |              6 |
+| Mathematics    |              6 |
++----------------+----------------+
+2 rows in set (0.00 sec)
+
++-----------+----------+---------------------+
+| FirstName | LastName | CourseName          |
++-----------+----------+---------------------+
+| Jahi      | Doe      | Introduction to SQL |
+| Jahi      | Doe      | Data Structures     |
+| Jani      | Smith    | Introduction to SQL |
+| Jani      | Smith    | Data Structures     |
+| Alivish   | Johnson  | Introduction to SQL |
+| Alivish   | Johnson  | Data Structures     |
+| Bijara    | Brown    | Introduction to SQL |
+| Bijara    | Brown    | Data Structures     |
+| Charlie   | Davis    | Introduction to SQL |
+| Charlie   | Davis    | Data Structures     |
+| Drashti   | Vasani   | Introduction to SQL |
+| Drashti   | Vasani   | Data Structures     |
++-----------+----------+---------------------+
+12 rows in set (0.00 sec)
+
++-----------+----------+---------------------+
+| FirstName | LastName | CourseName          |
++-----------+----------+---------------------+
+| Jahi      | Doe      | Introduction to SQL |
+| Jahi      | Doe      | Data Structures     |
+| Jani      | Smith    | Introduction to SQL |
+| Jani      | Smith    | Data Structures     |
+| Alivish   | Johnson  | Introduction to SQL |
+| Alivish   | Johnson  | Data Structures     |
+| Bijara    | Brown    | Introduction to SQL |
+| Bijara    | Brown    | Data Structures     |
+| Charlie   | Davis    | Introduction to SQL |
+| Charlie   | Davis    | Data Structures     |
+| Drashti   | Vasani   | Introduction to SQL |
+| Drashti   | Vasani   | Data Structures     |
++-----------+----------+---------------------+
+12 rows in set (0.00 sec)
+
+Empty set (0.00 sec)
+
++-----------+-----------+----------+----------------+
+| StudentID | FirstName | LastName | EnrollmentYear |
++-----------+-----------+----------+----------------+
+|         1 | Jahi      | Doe      |           2022 |
+|         2 | Jani      | Smith    |           2021 |
+|         3 | Alivish   | Johnson  |           2022 |
+|         4 | Bijara    | Brown    |           2022 |
+|         5 | Charlie   | Davis    |           2022 |
+|         6 | Drashti   | Vasani   |           2023 |
++-----------+-----------+----------+----------------+
+6 rows in set (0.00 sec)
+
++----------------+
+| FullName       |
++----------------+
+| Alice Johnson  |
+| Bob Lee        |
+| Charlie Wilson |
+| Diana Miller   |
+| Eve Davis      |
+| David Smith    |
++----------------+
+6 rows in set (0.00 sec)
+
++--------------+-----------+----------+----------------+---------------+
+| EnrollmentID | StudentID | CourseID | EnrollmentDate | Running_Total |
++--------------+-----------+----------+----------------+---------------+
+|            3 |         2 |      101 | 2021-08-01     |             1 |
+|            4 |         2 |      102 | 2021-08-01     |             2 |
+|            1 |         1 |      101 | 2022-08-01     |             3 |
+|            2 |         1 |      102 | 2022-08-01     |             4 |
+|            5 |         3 |      101 | 2022-08-01     |             5 |
+|            6 |         3 |      102 | 2022-08-01     |             6 |
+|            7 |         4 |      101 | 2022-08-01     |             7 |
+|            8 |         4 |      102 | 2022-08-01     |             8 |
+|            9 |         5 |      101 | 2022-08-01     |             9 |
+|           10 |         5 |      102 | 2022-08-01     |            10 |
+|           11 |         6 |      101 | 2023-08-01     |            11 |
+|           12 |         6 |      102 | 2023-08-01     |            12 |
++--------------+-----------+----------+----------------+---------------+
+12 rows in set (0.00 sec)
+
++-----------+----------------+----------------+
+| StudentID | EnrollmentDate | Student_Status |
++-----------+----------------+----------------+
+|         1 | 2022-08-01     | Senior         |
+|         1 | 2022-08-01     | Senior         |
+|         2 | 2021-08-01     | Senior         |
+|         2 | 2021-08-01     | Senior         |
+|         3 | 2022-08-01     | Senior         |
+|         3 | 2022-08-01     | Senior         |
+|         4 | 2022-08-01     | Senior         |
+|         4 | 2022-08-01     | Senior         |
+|         5 | 2022-08-01     | Senior         |
+|         5 | 2022-08-01     | Senior         |
+|         6 | 2023-08-01     | Junior         |
+|         6 | 2023-08-01     | Junior         |
++-----------+----------------+----------------+
+12 rows in set (0.00 sec)
